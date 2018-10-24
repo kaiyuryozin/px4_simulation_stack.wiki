@@ -27,7 +27,20 @@ make posix_sitl_defalut gazebo
 
 ### PX4 Installation
 
+See [https://dev.px4.io/en/setup/dev_env_linux_ubuntu.html](https://dev.px4.io/en/setup/dev_env_linux_ubuntu.html).  
+
+`.bashrc`と`.profile`に設定を書き込むと便利です。
+Firmwareディレクトリに
+```
+echo "source $(pwd)/Tools/setup_gazebo.bash $(pwd) $(pwd)/build/posix_sitl_default" >> ~/.bashrc
+echo "export ROS_PACKAGE_PATH=\$ROS_PACKAGE_PATH:$(pwd)" >> ~/.bashrc
+echo "export ROS_PACKAGE_PATH=\$ROS_PACKAGE_PATH:$(pwd)/Tools/sitl_gazebo" >> ~/.bashrc
+echo "export GAZEBO_PLUGIN_PATH=\$GAZEBO_PLUGIN_PATH:$(pwd)/build/posix_sitl_default/build_gazebo" >> ~/.bashrc
+```
+
 ### Setting Up PX4 SITL
+
+See [https://dev.px4.io/en/simulation/ros_interface.html](https://dev.px4.io/en/simulation/ros_interface.html).
 
 ### Exporting Gazebo Model Path
 
