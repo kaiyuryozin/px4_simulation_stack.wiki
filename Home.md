@@ -7,6 +7,8 @@ PX4 SITLガゼボシミュレーションのためのパッケージ。
 
 ## Launch Files
 
-hexa_urdf_sitl.launchを起動するには、ガゼボモデルデータベースのガゼボモデルをGAZEBO_MODEL_PATHに配置する必要があります。 ガゼボモデルデータベースのガゼボモデルは、https：//bitbucket.org/osrf/gazebo_models/overviewからダウンロードできます。
+### hexa_urdf_sitl.launch
 
-この起動ファイルには、この問題のためにGazebo 7.4.0以降が必要です。 ここでは、OSRFリポジトリからのGazeboのインストールについて説明します。 ROS Kineticは、このページのGazebo 7.xシリーズで使用する必要があります。
+`hexa_urdf_sitl.launch`を起動するには、ガゼボモデルデータベースのガゼボモデルを`GAZEBO_MODEL_PATH`に配置する必要があります。 ガゼボモデルデータベースのガゼボモデルは、[https：//bitbucket.org/osrf/gazebo_models/overview](https://bitbucket.org/osrf/gazebo_models/overview)からダウンロードできます。
+
+[この起動ファイル](http://answers.gazebosim.org/question/18014/gazebo-7-ambulance-model-and-other-invalid-mesh-filename-extension-crash/)には、Gazebo 7.4.0以降が必要です。 ここでは、OSRFリポジトリからのGazeboのインストールについて説明します。 ROS Kineticは、[このページ](http://gazebosim.org/tutorials?tut=ros_wrapper_versions)のGazebo 7.xシリーズで使用する必要があります。
