@@ -4,6 +4,34 @@ px4_simulation_stack
 
 PX4 SITLガゼボシミュレーションのためのパッケージ。
 
+## Docker
+
+### Build Image
+
+### Run Container
+
+
+
+
+
+## Without Docker
+
+### PX4 Installation
+
+### Setting Up PX4 SITL
+
+### Exporting Gazebo Model Path
+
+
+
+
+
+
+## Run Gazebo Remotely
+### Export Environment Variables
+### Run Launch Files
+**Gazebo**
+**Gazebo and PX4 SITL**
 
 ## Launch Files
 
