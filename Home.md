@@ -73,7 +73,26 @@ hostname -I
 
 ### Run Launch Files
 **Gazebo**
+
+Gazeboだけを実行する場合は、サーバーマシンで次のコマンドを実行します。
+```
+roslaunch px4_simulation_stack gzserver.launch
+```
+クライアントマシンで、
+```
+roslaunch px4_simulation_stack gzclient.launch
+```
+
 **Gazebo and PX4 SITL**
+
+GazeboとPX4 SITLを実行する場合は、サーバーマシンで次のコマンドを実行します。
+```
+roslaunch px4_simulation_stack posix_sitl_remote_server.launch
+```
+クライアントマシンで、
+```
+roslaunch px4_simulation_stack gzclient.launch
+```
 
 ## Launch Files
 
