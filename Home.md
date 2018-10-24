@@ -44,13 +44,33 @@ See [https://dev.px4.io/en/simulation/ros_interface.html](https://dev.px4.io/en/
 
 ### Exporting Gazebo Model Path
 
+In px4_simulation_stack directory,
 
-
-
-
+px4_simulation_stackディレクトリで、  
+```
+echo "export GAZEBO_MODEL_PATH=\$GAZEBO_MODEL_PATH:$(pwd)/Tools/sitl_gazebo/models" >> ~/.bashrc
+```
+これらの設定を.bashrcと.profileに書き込む場合は、初めてソースを忘れることはありません。  
 
 ## Run Gazebo Remotely
 ### Export Environment Variables
+
+サーバーマシンで、
+```
+export ROS_MASTER_URI=http://server_ip:11311
+export ROS_IP=host_ip_server
+```
+クライアントマシンで、
+```
+export ROS_MASTER_URI=http://server_ip:11311
+export ROS_IP=host_ip_client
+export GAZEBO_MASTER_URI=http://server_ip:11345
+```
+実行することによって各マシンのhost_ipを確認することができます
+```
+hostname -I
+```
+
 ### Run Launch Files
 **Gazebo**
 **Gazebo and PX4 SITL**
