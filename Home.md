@@ -8,11 +8,20 @@ PX4 SITLガゼボシミュレーションのためのパッケージ。
 
 ### Build Image
 
+```
+cd ~/catkin_ws/src/px4_simulation_stack/docker
+docker build -t uenota/px4sim:1.0 .
+```
+  参考：[Dockerfile](https://github.com/kaiyuryozin/px4_simulation_stack/blob/master/docker/Dockerfile)
+
 ### Run Container
 
-
-
-
+**コンテナを実行する**
+[http://wiki.ros.org/docker/Tutorials/GUI](http://wiki.ros.org/docker/Tutorials/GUI)を参照してください。
+はじめにPX4ファイルを構築する。
+```
+make posix_sitl_defalut gazebo
+```
 
 ## Without Docker
 
